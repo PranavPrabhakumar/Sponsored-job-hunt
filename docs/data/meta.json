@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-01T06:49+00:00",
+ "generated_at": "2026-12-02T05:44+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/46593390891",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/46819288999",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
    "ok": true,
-   "url": "https://assets.publishing.service.gov.uk/media/6b0d3baec29db7468056c1fa/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-30.csv",
-   "file_date": "2026-11-30",
-   "updated": "2026-11-30T09:22:14+00:00",
-   "rows": 142548,
-   "skilled_worker_sponsors": 126784
+   "url": "https://assets.publishing.service.gov.uk/media/6b0ea11c7d0626d474c31123/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-01.csv",
+   "file_date": "2026-12-01",
+   "updated": "2026-12-01T10:32:23+00:00",
+   "rows": 142555,
+   "skilled_worker_sponsors": 126791
   },
   "adzuna": {
    "calls": 0,
@@ -20,9 +20,9 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1699,
+   "found": 1696,
    "ok": true,
-   "detail_calls": 1
+   "detail_calls": 0
   }
  },
  "targets": [
@@ -94,28 +94,23 @@
   "held": 1
  },
  "counts": {
-  "checked": 37,
-  "kept": 1,
-  "rejected": 36,
+  "checked": 67,
+  "kept": 0,
+  "rejected": 67,
   "showing": 15,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title doesn't match your targets": 12,
-  "salary below the visa minimum": 10,
-  "title has 'business analyst'": 10,
-  "title has 'lead'": 1,
-  "title has 'manager'": 1,
-  "title has 'engineer'": 1,
-  "title has 'director'": 1
+  "title doesn't match your targets": 21,
+  "title has 'manager'": 19,
+  "title has 'engineer'": 13,
+  "salary below the visa minimum": 11,
+  "title has 'senior'": 1,
+  "title has 'business analyst'": 1,
+  "title has 'data protection'": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-11-26T22:58+00:00",
-   "checked": 4,
-   "kept": 0
-  },
   {
    "at": "2026-11-27T08:21+00:00",
    "checked": 25,
@@ -170,6 +165,11 @@
    "at": "2026-12-01T06:49+00:00",
    "checked": 37,
    "kept": 1
+  },
+  {
+   "at": "2026-12-02T05:44+00:00",
+   "checked": 67,
+   "kept": 0
   }
  ]
 }
