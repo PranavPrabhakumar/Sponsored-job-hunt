@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-02T05:44+00:00",
+ "generated_at": "2026-12-03T07:06+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/46819288999",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/47055233730",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
    "ok": true,
-   "url": "https://assets.publishing.service.gov.uk/media/6b0ea11c7d0626d474c31123/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-01.csv",
-   "file_date": "2026-12-01",
-   "updated": "2026-12-01T10:32:23+00:00",
-   "rows": 142555,
-   "skilled_worker_sponsors": 126791
+   "url": "https://assets.publishing.service.gov.uk/media/6b10025c2e2e489d043d17b4/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-02.csv",
+   "file_date": "2026-12-02",
+   "updated": "2026-12-02T11:47:38+00:00",
+   "rows": 142569,
+   "skilled_worker_sponsors": 126807
   },
   "adzuna": {
    "calls": 0,
@@ -20,9 +20,9 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1696,
+   "found": 1703,
    "ok": true,
-   "detail_calls": 0
+   "detail_calls": 15
   }
  },
  "targets": [
@@ -90,32 +90,40 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": true,
-  "held": 1
+  "quiet_hours": false,
+  "sent": 7,
+  "rule_changes": 0,
+  "channels": {
+   "github": {
+    "ok": true,
+    "issue": 1
+   }
+  }
  },
  "counts": {
-  "checked": 67,
-  "kept": 0,
-  "rejected": 67,
-  "showing": 15,
+  "checked": 146,
+  "kept": 6,
+  "rejected": 140,
+  "showing": 19,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title doesn't match your targets": 21,
-  "title has 'manager'": 19,
-  "title has 'engineer'": 13,
-  "salary below the visa minimum": 11,
-  "title has 'senior'": 1,
-  "title has 'business analyst'": 1,
-  "title has 'data protection'": 1
+  "title doesn't match your targets": 44,
+  "title has 'manager'": 26,
+  "title has 'senior'": 19,
+  "salary below the visa minimum": 10,
+  "title has 'business analyst'": 9,
+  "recruitment agency, employer not named": 9,
+  "title has 'engineer'": 7,
+  "title has 'avp'": 4,
+  "title has 'lead'": 4,
+  "older listing": 2,
+  "title has 'vp'": 2,
+  "title has 'director'": 2,
+  "title has 'vice president'": 2
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-11-27T08:21+00:00",
-   "checked": 25,
-   "kept": 0
-  },
   {
    "at": "2026-11-27T19:27+00:00",
    "checked": 24,
@@ -170,6 +178,11 @@
    "at": "2026-12-02T05:44+00:00",
    "checked": 67,
    "kept": 0
+  },
+  {
+   "at": "2026-12-03T07:06+00:00",
+   "checked": 146,
+   "kept": 6
   }
  ]
 }
