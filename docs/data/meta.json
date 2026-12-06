@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T13:23+00:00",
+ "generated_at": "2026-12-06T21:49+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/47654674807",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/47706227332",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
@@ -93,25 +93,18 @@
   "quiet_hours": false
  },
  "counts": {
-  "checked": 25,
+  "checked": 2,
   "kept": 0,
-  "rejected": 25,
+  "rejected": 2,
   "showing": 20,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title has 'manager'": 19,
-  "title doesn't match your targets": 2,
-  "older listing": 2,
-  "title has 'business analyst'": 2
+  "title has 'engineer'": 1,
+  "title has 'business analyst'": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-11-30T03:24+00:00",
-   "checked": 33,
-   "kept": 1
-  },
   {
    "at": "2026-11-30T15:20+00:00",
    "checked": 142,
@@ -165,6 +158,11 @@
   {
    "at": "2026-12-06T13:23+00:00",
    "checked": 25,
+   "kept": 0
+  },
+  {
+   "at": "2026-12-06T21:49+00:00",
+   "checked": 2,
    "kept": 0
   }
  ]
