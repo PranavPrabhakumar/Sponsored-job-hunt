@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-07T03:25+00:00",
+ "generated_at": "2026-12-07T15:10+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/47742242133",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/47850707607",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
    "ok": true,
-   "url": "https://assets.publishing.service.gov.uk/media/6b127d53aff8a57535c6979b/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-04.csv",
-   "file_date": "2026-12-04",
-   "updated": "2026-12-04T09:24:07+00:00",
-   "rows": 142600,
-   "skilled_worker_sponsors": 126834
+   "url": "https://assets.publishing.service.gov.uk/media/6b1674cafa2e7c5afc3d19d3/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-07.csv",
+   "file_date": "2026-12-07",
+   "updated": "2026-12-07T09:20:25+00:00",
+   "rows": 142596,
+   "skilled_worker_sponsors": 126845
   },
   "adzuna": {
    "calls": 0,
@@ -90,26 +90,25 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": true,
-  "held": 0
+  "quiet_hours": false
  },
  "counts": {
-  "checked": 1,
+  "checked": 30,
   "kept": 0,
-  "rejected": 1,
+  "rejected": 30,
   "showing": 20,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title has 'engineer'": 1
+  "title has 'manager'": 22,
+  "title doesn't match your targets": 4,
+  "title has 'principal'": 1,
+  "title has 'engineer'": 1,
+  "older listing": 1,
+  "title has 'head'": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-01T06:49+00:00",
-   "checked": 37,
-   "kept": 1
-  },
   {
    "at": "2026-12-02T05:44+00:00",
    "checked": 67,
@@ -163,6 +162,11 @@
   {
    "at": "2026-12-07T03:25+00:00",
    "checked": 1,
+   "kept": 0
+  },
+  {
+   "at": "2026-12-07T15:10+00:00",
+   "checked": 30,
    "kept": 0
   }
  ]
