@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-08T04:59+00:00",
+ "generated_at": "2026-12-08T18:14+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/47990702825",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48127766632",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
    "ok": true,
-   "url": "https://assets.publishing.service.gov.uk/media/6b1674cafa2e7c5afc3d19d3/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-07.csv",
-   "file_date": "2026-12-07",
-   "updated": "2026-12-07T09:20:25+00:00",
-   "rows": 142596,
-   "skilled_worker_sponsors": 126845
+   "url": "https://assets.publishing.service.gov.uk/media/6b17d4ae2272dd0224bc7eb7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-08.csv",
+   "file_date": "2026-12-08",
+   "updated": "2026-12-08T10:47:32+00:00",
+   "rows": 142624,
+   "skilled_worker_sponsors": 126867
   },
   "adzuna": {
    "calls": 0,
@@ -20,9 +20,9 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1695,
+   "found": 1698,
    "ok": true,
-   "detail_calls": 0
+   "detail_calls": 13
   }
  },
  "targets": [
@@ -90,30 +90,42 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": true,
-  "held": 0
+  "quiet_hours": false,
+  "sent": 4,
+  "rule_changes": 0,
+  "channels": {
+   "github": {
+    "ok": true,
+    "issue": 1
+   }
+  }
  },
  "counts": {
-  "checked": 6,
-  "kept": 0,
-  "rejected": 6,
-  "showing": 20,
+  "checked": 122,
+  "kept": 4,
+  "rejected": 118,
+  "showing": 24,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title doesn't match your targets": 2,
-  "title has 'senior'": 1,
-  "salary below the visa minimum": 1,
-  "older listing": 1,
-  "title has 'manager'": 1
+  "title doesn't match your targets": 37,
+  "title has 'manager'": 22,
+  "title has 'senior'": 13,
+  "salary below the visa minimum": 12,
+  "recruitment agency, employer not named": 9,
+  "older listing": 7,
+  "title has 'engineer'": 4,
+  "title has 'director'": 3,
+  "title has 'avp'": 3,
+  "title has 'vp'": 2,
+  "title has 'principal'": 2,
+  "short fixed-term contract": 1,
+  "title has 'business analyst'": 1,
+  "title has 'lead'": 1,
+  "title has 'vice president'": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-03T07:06+00:00",
-   "checked": 146,
-   "kept": 6
-  },
   {
    "at": "2026-12-04T06:50+00:00",
    "checked": 47,
@@ -168,6 +180,11 @@
    "at": "2026-12-08T04:59+00:00",
    "checked": 6,
    "kept": 0
+  },
+  {
+   "at": "2026-12-08T18:14+00:00",
+   "checked": 122,
+   "kept": 4
   }
  ]
 }
