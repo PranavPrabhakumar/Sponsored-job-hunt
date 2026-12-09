@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T18:14+00:00",
+ "generated_at": "2026-12-09T03:44+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48127766632",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48223160905",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
@@ -20,9 +20,9 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1698,
+   "found": 1696,
    "ok": true,
-   "detail_calls": 13
+   "detail_calls": 0
   }
  },
  "targets": [
@@ -90,47 +90,21 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": false,
-  "sent": 4,
-  "rule_changes": 0,
-  "channels": {
-   "github": {
-    "ok": true,
-    "issue": 1
-   }
-  }
+  "quiet_hours": true,
+  "held": 0
  },
  "counts": {
-  "checked": 122,
-  "kept": 4,
-  "rejected": 118,
+  "checked": 2,
+  "kept": 0,
+  "rejected": 2,
   "showing": 24,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title doesn't match your targets": 37,
-  "title has 'manager'": 22,
-  "title has 'senior'": 13,
-  "salary below the visa minimum": 12,
-  "recruitment agency, employer not named": 9,
-  "older listing": 7,
-  "title has 'engineer'": 4,
-  "title has 'director'": 3,
-  "title has 'avp'": 3,
-  "title has 'vp'": 2,
-  "title has 'principal'": 2,
-  "short fixed-term contract": 1,
-  "title has 'business analyst'": 1,
-  "title has 'lead'": 1,
-  "title has 'vice president'": 1
+  "title has 'engineer'": 2
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-04T06:50+00:00",
-   "checked": 47,
-   "kept": 2
-  },
   {
    "at": "2026-12-04T16:57+00:00",
    "checked": 41,
@@ -185,6 +159,11 @@
    "at": "2026-12-08T18:14+00:00",
    "checked": 122,
    "kept": 4
+  },
+  {
+   "at": "2026-12-09T03:44+00:00",
+   "checked": 2,
+   "kept": 0
   }
  ]
 }
