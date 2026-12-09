@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-09T03:44+00:00",
+ "generated_at": "2026-12-09T17:53+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48223160905",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48366993118",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
    "ok": true,
-   "url": "https://assets.publishing.service.gov.uk/media/6b17d4ae2272dd0224bc7eb7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-08.csv",
-   "file_date": "2026-12-08",
-   "updated": "2026-12-08T10:47:32+00:00",
-   "rows": 142624,
-   "skilled_worker_sponsors": 126867
+   "url": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
+   "file_date": "2026-12-09",
+   "updated": "2026-12-09T09:59:30+00:00",
+   "rows": 142654,
+   "skilled_worker_sponsors": 126898
   },
   "adzuna": {
    "calls": 0,
@@ -22,7 +22,7 @@
    "calls": 19,
    "found": 1696,
    "ok": true,
-   "detail_calls": 0
+   "detail_calls": 1
   }
  },
  "targets": [
@@ -90,26 +90,26 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": true,
-  "held": 0
+  "quiet_hours": false
  },
  "counts": {
-  "checked": 2,
+  "checked": 27,
   "kept": 0,
-  "rejected": 2,
+  "rejected": 27,
   "showing": 24,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title has 'engineer'": 2
+  "title has 'manager'": 14,
+  "title doesn't match your targets": 5,
+  "title has 'senior'": 4,
+  "title has 'business analyst'": 1,
+  "older listing": 1,
+  "title has 'engineer'": 1,
+  "recruitment agency, employer not named": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-04T16:57+00:00",
-   "checked": 41,
-   "kept": 0
-  },
   {
    "at": "2026-12-05T00:54+00:00",
    "checked": 4,
@@ -163,6 +163,11 @@
   {
    "at": "2026-12-09T03:44+00:00",
    "checked": 2,
+   "kept": 0
+  },
+  {
+   "at": "2026-12-09T17:53+00:00",
+   "checked": 27,
    "kept": 0
   }
  ]
