@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-11T01:30+00:00",
+ "generated_at": "2026-12-11T18:04+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48690701916",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48843299317",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
    "ok": true,
-   "url": "https://assets.publishing.service.gov.uk/media/6b1a9b1c03ce23c9c0f8b36d/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-10.csv",
-   "file_date": "2026-12-10",
-   "updated": "2026-12-10T13:22:53+00:00",
-   "rows": 142643,
-   "skilled_worker_sponsors": 126875
+   "url": "https://assets.publishing.service.gov.uk/media/6b1bbe9432c9f5eec411ede7/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-11.csv",
+   "file_date": "2026-12-11",
+   "updated": "2026-12-11T09:23:28+00:00",
+   "rows": 142628,
+   "skilled_worker_sponsors": 126855
   },
   "adzuna": {
    "calls": 0,
@@ -20,9 +20,9 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1691,
+   "found": 1688,
    "ok": true,
-   "detail_calls": 1
+   "detail_calls": 0
   }
  },
  "targets": [
@@ -90,32 +90,33 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": true,
-  "held": 1
+  "quiet_hours": false,
+  "sent": 1,
+  "rule_changes": 0,
+  "channels": {
+   "github": {
+    "ok": true,
+    "issue": 1
+   }
+  }
  },
  "counts": {
-  "checked": 29,
-  "kept": 1,
-  "rejected": 28,
-  "showing": 23,
+  "checked": 23,
+  "kept": 0,
+  "rejected": 23,
+  "showing": 22,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "older listing": 15,
-  "title has 'manager'": 4,
-  "title doesn't match your targets": 3,
-  "salary below the visa minimum": 2,
-  "title has 'senior'": 2,
-  "title has 'business analyst'": 1,
+  "older listing": 6,
+  "title doesn't match your targets": 6,
+  "title has 'manager'": 6,
+  "title has 'senior'": 3,
+  "employer not on the sponsor register": 1,
   "title has 'engineer'": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-05T20:25+00:00",
-   "checked": 3,
-   "kept": 0
-  },
   {
    "at": "2026-12-06T03:13+00:00",
    "checked": 0,
@@ -170,6 +171,11 @@
    "at": "2026-12-11T01:30+00:00",
    "checked": 29,
    "kept": 1
+  },
+  {
+   "at": "2026-12-11T18:04+00:00",
+   "checked": 23,
+   "kept": 0
   }
  ]
 }
