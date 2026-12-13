@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T09:29+00:00",
+ "generated_at": "2026-12-13T01:59+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/48957885671",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/49053919356",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
@@ -20,7 +20,7 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1686,
+   "found": 1687,
    "ok": true,
    "detail_calls": 0
   }
@@ -90,27 +90,25 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": false
+  "quiet_hours": true,
+  "held": 0
  },
  "counts": {
-  "checked": 11,
+  "checked": 13,
   "kept": 0,
-  "rejected": 11,
+  "rejected": 13,
   "showing": 22,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title has 'manager'": 7,
-  "title doesn't match your targets": 3,
-  "title has 'engineer'": 1
+  "older listing": 7,
+  "title has 'manager'": 2,
+  "title doesn't match your targets": 2,
+  "title has 'engineer'": 1,
+  "title has 'director'": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-06T13:23+00:00",
-   "checked": 25,
-   "kept": 0
-  },
   {
    "at": "2026-12-06T21:49+00:00",
    "checked": 2,
@@ -164,6 +162,11 @@
   {
    "at": "2026-12-12T09:29+00:00",
    "checked": 11,
+   "kept": 0
+  },
+  {
+   "at": "2026-12-13T01:59+00:00",
+   "checked": 13,
    "kept": 0
   }
  ]
