@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T13:29+00:00",
+ "generated_at": "2026-12-16T22:11+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/49807934660",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/49917589240",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
@@ -20,7 +20,7 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1692,
+   "found": 1690,
    "ok": true,
    "detail_calls": 1
   }
@@ -90,38 +90,24 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": false,
-  "sent": 2,
-  "rule_changes": 0,
-  "channels": {
-   "github": {
-    "ok": true,
-    "issue": 1
-   }
-  }
+  "quiet_hours": false
  },
  "counts": {
-  "checked": 16,
-  "kept": 1,
-  "rejected": 15,
-  "showing": 22,
+  "checked": 7,
+  "kept": 0,
+  "rejected": 7,
+  "showing": 20,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "title doesn't match your targets": 6,
-  "title has 'engineer'": 4,
-  "title has 'business analyst'": 2,
-  "title has 'senior'": 1,
-  "older listing": 1,
-  "title has 'manager'": 1
+  "title has 'senior'": 3,
+  "title has 'lead'": 1,
+  "recruitment agency, employer not named": 1,
+  "title doesn't match your targets": 1,
+  "older listing": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-09T03:44+00:00",
-   "checked": 2,
-   "kept": 0
-  },
   {
    "at": "2026-12-09T17:53+00:00",
    "checked": 27,
@@ -176,6 +162,11 @@
    "at": "2026-12-16T13:29+00:00",
    "checked": 16,
    "kept": 1
+  },
+  {
+   "at": "2026-12-16T22:11+00:00",
+   "checked": 7,
+   "kept": 0
   }
  ]
 }
