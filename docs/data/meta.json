@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T10:56+00:00",
+ "generated_at": "2026-12-17T17:54+00:00",
  "repo": "PranavPrabhakumar/Sponsored-job-hunt",
- "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/50036511365",
+ "run_url": "https://github.com/PranavPrabhakumar/Sponsored-job-hunt/actions/runs/50119342209",
  "schedule": "every 2 hours",
  "sources": {
   "register": {
@@ -20,9 +20,9 @@
   },
   "reed": {
    "calls": 19,
-   "found": 1690,
+   "found": 1691,
    "ok": true,
-   "detail_calls": 2
+   "detail_calls": 0
   }
  },
  "targets": [
@@ -90,37 +90,26 @@
   "errors": []
  },
  "alerts": {
-  "quiet_hours": false,
-  "sent": 1,
-  "rule_changes": 0,
-  "channels": {
-   "github": {
-    "ok": true,
-    "issue": 1
-   }
-  }
+  "quiet_hours": false
  },
  "counts": {
-  "checked": 11,
-  "kept": 1,
-  "rejected": 10,
+  "checked": 12,
+  "kept": 0,
+  "rejected": 12,
   "showing": 21,
   "removed_by_new_rules": 0
  },
  "rejected": {
-  "older listing": 4,
   "title doesn't match your targets": 3,
-  "recruitment agency, employer not named": 1,
-  "title has 'qa'": 1,
-  "title has 'senior'": 1
+  "title has 'manager'": 3,
+  "title has 'business analyst'": 2,
+  "salary below the visa minimum": 1,
+  "older listing": 1,
+  "title has 'senior'": 1,
+  "title has 'engineer'": 1
  },
  "dashboard": "https://pranavprabhakumar.github.io/Sponsored-job-hunt/",
  "recent_runs": [
-  {
-   "at": "2026-12-11T01:30+00:00",
-   "checked": 29,
-   "kept": 1
-  },
   {
    "at": "2026-12-11T18:04+00:00",
    "checked": 23,
@@ -175,6 +164,11 @@
    "at": "2026-12-17T10:56+00:00",
    "checked": 11,
    "kept": 1
+  },
+  {
+   "at": "2026-12-17T17:54+00:00",
+   "checked": 12,
+   "kept": 0
   }
  ]
 }
